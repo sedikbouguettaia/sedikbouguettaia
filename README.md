@@ -27,9 +27,9 @@ I'm a Computer Science graduate and Master's student in **Data Science & Intelli
 | Project | Description | Tech |
 |--------|-------------|------|
 | [ Cardiovascular AI Prediction](https://github.com/sedikbouguettaia/cardiovascular-ai-xai) | Intelligent prediction system with explainability (XAI) | Python, ML, SHAP, LIME |
-| [🏪 El-Khayrat Bakeries ERP](https://github.com/sedikbouguettaia/elkhayrat-erp) | Full ERP system for bakery chain management | Odoo, Python, PostgreSQL |
-| [🏠 IoT Smart Home System](https://github.com/sedikbouguettaia/smart-home-iot) | Smart home automation with cloud & mobile app | IoT, MQTT, Cloud, React Native |
-| [🏢 Sonelgaz Task Manager](https://github.com/sedikbouguettaia/sonelgaz-webapp) | Internal web app for national task & project management | PHP, JS, MySQL, Bootstrap |
+| [ El-Khayrat Bakeries ERP](https://github.com/sedikbouguettaia/elkhayrat-erp) | Full ERP system for bakery chain management | Odoo, Python, PostgreSQL |
+| [ IoT Smart Home System](https://github.com/sedikbouguettaia/smart-home-iot) | Smart home automation with cloud & mobile app | IoT, MQTT, Cloud, React Native |
+| [ Sonelgaz Task Manager](https://github.com/sedikbouguettaia/sonelgaz-webapp) | Internal web app for national task & project management | PHP, JS, MySQL, Bootstrap |
  
 ---
  
